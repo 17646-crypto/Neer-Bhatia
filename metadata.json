@@ -1,0 +1,7 @@
+{
+  "name": " CodeLingo AI Tutor",
+  "description": "An AI-powered tutor to help you decode bugs, refine code in HTML, Python, JS, and CSS, and learn languages like English, Hindi, German, French, Japanese, and Russian. It features text chat, thinking modes, and real-time voice conversations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
